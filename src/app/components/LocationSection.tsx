@@ -32,8 +32,15 @@ export function LocationSection() {
                 <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm mb-3">
                   <Phone className="w-6 h-6" />
                 </div>
-                <h4 className="text-lg mb-2">Telepon</h4>
-                <p className="text-white/90 text-sm">+62 823-4567-8901</p>
+                <h4 className="text-lg mb-2">WhatsApp</h4>
+                <a
+                  href="https://wa.me/6282227080997"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white/90 text-sm hover:text-white transition-colors"
+                >
+                  0822-2708-0997
+                </a>
               </div>
 
               <div className="flex flex-col items-center text-center">

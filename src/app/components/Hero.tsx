@@ -2,6 +2,13 @@ import { ImageWithFallback } from './figma/ImageWithFallback';
 import { MapPin, Clock } from 'lucide-react';
 
 export function Hero() {
+  const scrollToMenu = () => {
+    const menuSection = document.getElementById('menu');
+    if (menuSection) {
+      menuSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <section id="beranda" className="relative min-h-screen flex items-center">
       <div className="absolute inset-0 z-0">
@@ -14,11 +21,11 @@ export function Hero() {
       </div>
 
       <div className="container mx-auto px-4 relative z-10 pt-20">
-        <div className="max-w-3xl text-white">          
+        <div className="max-w-3xl text-white">
           <h2 className="text-5xl md:text-7xl mb-6">
             RM Rengganis
           </h2>
-          
+
           <p className="text-xl md:text-2xl mb-8 text-gray-100">
             Nikmati kelezatan masakan khas Nusantara di tengah kesejukan dataran tinggi Pekalongan-Dieng
           </p>
@@ -35,7 +42,10 @@ export function Hero() {
           </div>
 
           <div className="flex flex-wrap gap-4">
-            <button className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-3 rounded-full transition-colors">
+            <button
+              onClick={scrollToMenu}
+              className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-3 rounded-full transition-colors"
+            >
               Lihat Menu
             </button>
           </div>

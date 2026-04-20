@@ -35,9 +35,14 @@ export function Header() {
           <button onClick={() => scrollToSection('lokasi')} className="text-gray-700 hover:text-emerald-700 transition-colors">
             Lokasi
           </button>
-          <button className="bg-emerald-700 text-white px-5 py-2 rounded-full hover:bg-emerald-800 transition-colors">
+          <a
+            href="https://wa.me/6282227080997?text=Halo%20RM%20Rengganis%2C%20saya%20ingin%20bertanya%20tentang%20menu"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-emerald-700 text-white px-5 py-2 rounded-full hover:bg-emerald-800 transition-colors"
+          >
             Hubungi
-          </button>
+          </a>
         </div>
 
         {/* Mobile Menu Button */}
@@ -62,9 +67,14 @@ export function Header() {
             <button onClick={() => scrollToSection('lokasi')} className="text-gray-700 hover:text-emerald-700 transition-colors text-left">
               Lokasi
             </button>
-            <button className="bg-emerald-700 text-white px-6 py-2 rounded-full hover:bg-emerald-800 transition-colors">
+            <a
+              href="https://wa.me/6282227080997?text=Halo%20RM%20Rengganis%2C%20saya%20ingin%20bertanya%20tentang%20menu"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-emerald-700 text-white px-6 py-2 rounded-full hover:bg-emerald-800 transition-colors text-center"
+            >
               Hubungi
-            </button>
+            </a>
           </div>
         </div>
       )}
